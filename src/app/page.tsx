@@ -200,12 +200,17 @@ export default function Portfolio() {
               </div>
             </motion.div>
 
-            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={blurFade} className="group relative overflow-hidden rounded-[3rem] bg-[#0a0a0a] p-12 lg:p-16 border border-white/5 hover:border-white/20 transition-all duration-700">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={blurFade} className="flex flex-col group relative overflow-hidden rounded-[3rem] bg-[#0a0a0a] p-12 lg:p-16 border border-white/5 hover:border-white/20 transition-all duration-700">
               <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-              <Database className="text-emerald-400 mb-8" size={40} />
-              <h4 className="text-3xl lg:text-4xl font-bold tracking-tight mb-6">Customer Shopping Behavior</h4>
-              <p className="text-lg lg:text-xl text-zinc-400 font-light leading-relaxed mb-10 text-balance">Analyzed 3,900+ retail transactions across 18 attributes to identify high-value segments.</p>
-              <div className="flex flex-wrap gap-3 mt-auto">
+              <div className="relative z-10 flex justify-between items-start mb-8 w-full">
+                <Database className="text-emerald-400" size={40} />
+                <a href="https://github.com/gowthamt-22/Portfolio" target="_blank" rel="noreferrer" className="p-3 bg-white/5 border border-white/10 rounded-full hover:bg-white/20 transition-colors group/link" title="View Source Code">
+                  <ExternalLink size={20} className="text-zinc-400 group-hover/link:text-white transition-colors" />
+                </a>
+              </div>
+              <h4 className="relative z-10 text-3xl lg:text-4xl font-bold tracking-tight mb-6">Customer Shopping Behavior</h4>
+              <p className="relative z-10 text-lg lg:text-xl text-zinc-400 font-light leading-relaxed mb-10 text-balance">Analyzed 3,900+ retail transactions across 18 attributes to identify high-value segments.</p>
+              <div className="relative z-10 flex flex-wrap gap-3 mt-auto">
                 {['Python', 'SQL', 'Power BI'].map(tech => (
                   <span key={tech} className="px-5 py-2 bg-white/5 rounded-full text-xs font-semibold tracking-wide uppercase text-zinc-300 backdrop-blur-xl border border-white/10">{tech}</span>
                 ))}
