@@ -5,7 +5,7 @@ import { Mail, Phone, ArrowRight, ExternalLink, Globe, ChevronDown, Sparkles, Co
 import { useRef } from "react";
 
 // Premium Apple-like Blur Fade animation
-const blurFade = {
+const blurFade: any = {
   hidden: { opacity: 0, filter: "blur(10px)", y: 30 },
   visible: { 
     opacity: 1, 
@@ -15,7 +15,7 @@ const blurFade = {
   }
 };
 
-const staggerContainer = {
+const staggerContainer: any = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
